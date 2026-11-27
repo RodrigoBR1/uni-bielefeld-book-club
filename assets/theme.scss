@@ -25,6 +25,8 @@ $footer-bg:    $bar;
 $footer-fg:    $bar-text;
 
 // ---- Fonts (self-hosted in assets/fonts/, no Google Fonts CDN) ----
+// The base theme "cosmo" would load Google Fonts by itself: switch that off.
+$web-font-path: false;
 // Body/UI: Source Sans 3 (very readable on phones).
 // Headings: Literata (a serif designed for reading books on screens).
 $font-family-sans-serif: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
