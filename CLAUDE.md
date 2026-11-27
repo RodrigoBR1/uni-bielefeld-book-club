@@ -285,3 +285,12 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 4. **Explore:** mapas, estadísticas (a)–(f), descriptivos de `summary`, botón "Mostrar". Hito: cifras coinciden con la hoja.
 5. **Reviews y formularios:** páginas de reviews aprobadas, botón "Mandar review" con libro preseleccionado. Hito: una review de prueba aparece publicada.
 6. **Cierre:** Data, Privacy, CONTRIBUTING, plantillas de issue, `textos-pendientes.md` y `strings.yml` completos. Hito: checklist de §12.
+
+## 15. Decisiones técnicas tomadas (fase 1)
+
+- **Deploy:** rama `gh-pages`. Publicar = `Rscript build.R` + `quarto publish gh-pages --no-render --no-prompt` (sube `_site/` a `gh-pages`; GitHub Pages la sirve sola, sin GitHub Actions del repo). El código va a `main` con commit + push normal. `docs/` queda para documentos del mantenedor.
+- **URL con subpath:** `build.R` pasa `site_url` (sin `/` final) a `babelquarto::render_website()`; con `--preview` pasa `""` para que los links de idioma funcionen en localhost.
+- **Menú por idioma:** `build.R` genera `_quarto-<idioma>.yml` desde `i18n/strings.yml` + `R/navbar.R` (no editar esos archivos a mano).
+- **babelquarto, traducción faltante:** si una página no tiene `*.<idioma>.qmd`, no existe en ese idioma (404 desde el menú) y el selector oculta ese idioma. Por eso las reviews se escriben una vez por idioma con el mismo texto.
+- **Turco:** Quarto trae `_language-tr.yml` (le faltan 5 claves menores, que salen en inglés).
+- **Tema:** `cosmo` + `assets/theme.scss`; `$web-font-path: false` evita que cosmo cargue Google Fonts.
