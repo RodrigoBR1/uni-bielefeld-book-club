@@ -1,0 +1,75 @@
+session,title,author,country_ref,language_pub,year_pub,was_selected,date_meeting,in_uni_bibliothek_EN,in_uni_bibliothek_DE,in_uni_bibliothek_ORIGINAL
+1,Pedro Paramo,Juan Rulfo,Mexico,Spanish,1955,TRUE,2025-10-11,FALSE,FALSE,FALSE
+2,Ways of going home,Alejandro Zambra,Chile,Spanish,2013,TRUE,2026-12-08,FALSE,FALSE,FALSE
+3,Midnight Children,Salman Rushdie,India,English,1981,TRUE,2026-01-13,FALSE,FALSE,FALSE
+3,The passion according to GH,Clarisa Lispector,Brazil,Portuguese,1964,FALSE,,FALSE,FALSE,FALSE
+3,The Rat,Günter Grass,Germany,German,1986,FALSE,,FALSE,FALSE,FALSE
+4,Drive your plow over the bones of the dead,Olga Tokarczuk,Poland,Polish,2009,TRUE,2026-02-09,FALSE,FALSE,FALSE
+4,The surprising adventures of Baron Münchausen,Rudolf Erich Raspe,Germany,English,1781,FALSE,,FALSE,FALSE,FALSE
+4,The passion according to GH,Clarisa Lispector,Brazil,Portuguese,1964,FALSE,,FALSE,FALSE,FALSE
+4,The Rat,Günter Grass,Germany,German,1986,FALSE,,FALSE,FALSE,FALSE
+5,Madonna in a fur coat,Sabahattin Ali,Turkey,Turkish,1943,TRUE,2026-03-09,FALSE,FALSE,FALSE
+5,A short history of the blockade,Leanne Betasamosake,Canada,English,2021,FALSE,,FALSE,FALSE,FALSE
+5,The passion according to GH,Clarisa Lispector,Brazil,Portuguese,1964,FALSE,,FALSE,FALSE,FALSE
+5,The surprising adventures of Baron Münchausen,Rudolf Erich Raspe,Germany,English,1781,FALSE,,FALSE,FALSE,FALSE
+6,The Vegetarian,Han Kang,South Korea,Korean,2007,TRUE,2026-04-14,FALSE,TRUE,TRUE
+6,The Tunnel,Ernesto Sabato,Argentina,Spanish,1948,FALSE,,FALSE,FALSE,FALSE
+6,The Perfume,Patrick Süskind,Germany,German,1985,FALSE,,FALSE,FALSE,FALSE
+6,The Passion According to GH,Clarisa Lispector,Brazil,Portuguese,1964,FALSE,,FALSE,FALSE,FALSE
+7,Orlando,Virginia Woolf,England,English,1928,TRUE,2026-05-21,TRUE,TRUE,TRUE
+7,The Eye of the Heron,Ursula LeGuin,USA,English,1978,FALSE,,FALSE,FALSE,FALSE
+7,Silk,Alessandro Baricco,Italy,Italian,1996,FALSE,,FALSE,FALSE,FALSE
+7,In the sea there are crocodiles,Fabio Geda,Italy,Italian,2010,FALSE,,FALSE,FALSE,FALSE
+7,Affections,Rodrigo Hasbún,Bolivia,Spanish,2016,FALSE,,FALSE,FALSE,FALSE
+8,The Baron in the trees,Italo Calvino,Italy,Italian,1957,TRUE,2026-06-18,TRUE,TRUE,TRUE
+8,Chronicle of a death foretold,Gabriel García Márquez,Colombia,Spanish,1981,FALSE,,FALSE,FALSE,FALSE
+8,Flowers for Algernon,Daniel Keyes,USA,English,1959,FALSE,,FALSE,FALSE,FALSE
+8,Dandelion Wine,Ray Bradbury,USA,English,1957,FALSE,,FALSE,FALSE,FALSE
+8,"Manto, selected stories",Saadat Hasan Manto,India,Urdu,2003,FALSE,,FALSE,FALSE,FALSE
+9,The Left Hand of Darkness,Ursula LeGuin,USA,English,1969,FALSE,,FALSE,FALSE,FALSE
+9,Notes from underground,Fyodor Dostoievski,Russia,Russian,1864,TRUE,2026-07-17,TRUE,TRUE,TRUE
+9,Yesteryear,Caro Claire Burke,USA,English,2026,FALSE,,FALSE,FALSE,FALSE
+9,The Dangers of Smoking in Bed,Mariana Enriquez,Argentina,Spanish,2009,FALSE,,FALSE,FALSE,FALSE
+9,Persepolis,Marjane Satrapie,Iran,French,2000,FALSE,,FALSE,FALSE,FALSE
+9,The Red-Haired Woman,Orhan Pamuk,Turkey,Turkish,2016,FALSE,,FALSE,FALSE,FALSE
+10,The Story of a Shipwrecked Sailor,Gabriel García Márquez,Colombia,Spanish,1955,FALSE,,FALSE,FALSE,FALSE
+10,Cyrano de Bergerac,Edmond Rostand,France,French,1897,FALSE,,FALSE,FALSE,FALSE
+10,When Women Kill,Alia Trabuco,Chile,Spanish,2019,FALSE,,FALSE,FALSE,FALSE
+10,Novecento,Alessandro Baricco,Italy,Italian,1994,FALSE,,FALSE,FALSE,FALSE
+10,The Left Hand of Darkness,Ursula LeGuin,USA,English,1969,TRUE,2026-08-19,TRUE,TRUE,TRUE
+11,The Story of a Shipwrecked Sailor,Gabriel García Márquez,Colombia,Spanish,1955,TRUE,2026-09-23,TRUE,TRUE,TRUE
+11,A Thousand Splendid Suns,Khaled Hosseini,Afghanistan,English,2007,FALSE,,FALSE,FALSE,FALSE
+11,The Minds of Billy Milligan,Daniel Keyes,USA,English,1981,FALSE,,FALSE,FALSE,FALSE
+11,Cyrano de Bergerac,Edmond Rostand,France,French,1897,FALSE,,FALSE,FALSE,FALSE
+11,Things Fall Apart,Chinua Achebe,Nigeria,English,1958,FALSE,,FALSE,FALSE,FALSE
+12,Carmilla,Sheridan LeFanu,Ireland,English,1872,TRUE,2026-10-30,TRUE,TRUE,TRUE
+12,The Lamb,Lucy Rosa,United Kingdom,English,2025,FALSE,,FALSE,FALSE,FALSE
+12,We have always lived in the castle,Shirley Jackson,USA,English,1962,FALSE,,FALSE,FALSE,FALSE
+12,An Akward Age,Anna Starobinets,Russia,Russian,2010,FALSE,,FALSE,FALSE,FALSE
+12,The Master and Margarita,Mikhail Bulgakov,Russia,Russian,1967,FALSE,,FALSE,FALSE,FALSE
+12,Tender is the flesh,Agustina Bazterrica,Argentina,Spanish,2017,FALSE,,FALSE,FALSE,FALSE
+13,The seven who were hanged,Leonid Andreyev,Russia,Russian,1908,FALSE,,FALSE,FALSE,FALSE
+13,Nine stories,Jerome David Salinger,USA,English,1953,FALSE,,FALSE,FALSE,FALSE
+13,The Dangers of Smoking in Bed,Mariana Enriquez,Argentina,Spanish,2009,TRUE,,FALSE,FALSE,FALSE
+13,The Safekeep,Yael van der Wouden,Netherlands,English,2024,FALSE,,FALSE,FALSE,FALSE
+13,Contes de ma mère l'Oye,Charles Perrault,France,French,1697,FALSE,,FALSE,FALSE,FALSE
+14,Our Cut of Salt,,,,,,,,,
+14,"Erections, ejaculations, exhibitions and general tales of ordinary madness",,,,,,,,,
+14,Confessions of a Justified Sinner,,,,,,,,,
+14,Nefando,Mónica Ojeda,,,,,,,,
+14,The Idiot,Eliot Batuman,,,,,,,,
+14,Dolli Mini Walking Practice,,,,,,,,,
+14,Annihilation,Jeff Von der Meer,,,,,,,,
+14,The Hitchhikers Guide to the Galaxy,Douglas Adams,,,,,,,,
+14,Margarita and the master,,,,,,,,,
+14,The path to the nest of spiders,Italo Calvino,,,,,,,,
+14,The Underground {Rutroad},,,,,,,,,
+14,Confessions of a Mask,,,,,,,,,
+14,The temple of the Golden Pavillion,,,,,,,,,
+14,Siddharta,Hermann Hesse,,,,,,,,
+14,Remote Control,,,,,,,,,
+14,His Master's Voice,Stanislaw Lem,,,,,,,,
+14,The Art of Joy,Geliarda Sap...,,,,,,,,
+14,The Martian Chronicles,Ray Bradbury,,,,,,,,
+14,The Lost Wish (Witcher),,,,,,,,,
+14,Love in the Time of Cholera,Gabriel García Márquez,Colombia,Spanish,,,,,,

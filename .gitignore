@@ -1,0 +1,22 @@
+# Secrets
+.Renviron
+.env
+
+# Raw exports from Google Sheets (may contain private notes)
+*.xlsx
+*.xls
+
+# R / renv
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# Quarto / babelquarto build output
+_site/
+.quarto/
+/.luarc.json
+
+# Local Claude Code settings
+.claude/settings.local.json
