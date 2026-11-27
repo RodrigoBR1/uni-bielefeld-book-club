@@ -1,0 +1,7 @@
+---
+title: "[TEXTO PENDIENTE: data-title]"
+---
+
+<!-- Page stub (es). Texts: see docs/textos-pendientes.md -->
+
+[TEXTO PENDIENTE: data-intro]

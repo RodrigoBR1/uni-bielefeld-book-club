@@ -1,0 +1,58 @@
+# Short interface labels (buttons, menus, filters, axes, tooltips).
+# The maintainer fills in the values; leave "" while a label is not written.
+# If a value is empty, the site shows the key (e.g. "nav-home") and
+# build.R lists it in its report.
+#
+# Format: one entry per key, with a short note on what it should say and
+# one value per language (en, es, de, tr, it).
+
+# ---- Navbar (one label per page) ----
+nav-home:
+  note: "Navbar: link to the Home page"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-books:
+  note: "Navbar: link to the bookshelf / catalogue of all books"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-explore:
+  note: "Navbar: link to the maps and statistics page"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-reviews:
+  note: "Navbar: link to the list of member reviews"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-participate:
+  note: "Navbar: link to the page with the forms and how to join"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-data:
+  note: "Navbar: link to the page about the data pipeline"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""
+nav-privacy:
+  note: "Navbar: link to the privacy page"
+  en: ""
+  es: ""
+  de: ""
+  tr: ""
+  it: ""

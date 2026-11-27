@@ -20,3 +20,6 @@ _site/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Quarto freeze / temp files
+_freeze/

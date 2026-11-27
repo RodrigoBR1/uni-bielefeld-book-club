@@ -1,0 +1,3 @@
+# Copy this file to .Renviron (never commit .Renviron) and fill in the keys.
+GOOGLE_BOOKS_API_KEY=
+DEEPL_API_KEY=

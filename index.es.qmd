@@ -1,0 +1,11 @@
+---
+title: "[TEXTO PENDIENTE: home-title]"
+---
+
+<!-- Page stub (es). Texts: see docs/textos-pendientes.md -->
+
+[TEXTO PENDIENTE: home-intro]
+
+[TEXTO PENDIENTE: home-next-meeting]
+
+[TEXTO PENDIENTE: home-current-book]

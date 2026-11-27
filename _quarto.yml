@@ -1,0 +1,48 @@
+# Main Quarto configuration.
+# Render ONLY with babelquarto (see build.R), never with `quarto render`.
+
+project:
+  type: website
+  output-dir: _site
+  # Only .qmd pages are rendered (CLAUDE.md, README.md and docs/ stay out).
+  # Later phases will add e.g. "reviews/**/*.qmd" here.
+  render:
+    - "*.qmd"
+
+website:
+  # >>> Site name: change it here only (placeholder until there is a final name).
+  title: "Bielefeld Book Club"
+  # Final public URL (GitHub Pages project site, served under a subpath).
+  # babelquarto needs it at render time so language links work online.
+  site-url: https://rodrigobr1.github.io/uni-bielefeld-book-club/
+  repo-url: https://github.com/RodrigoBR1/uni-bielefeld-book-club
+  # The navbar items (with labels in each language) live in the generated
+  # files _quarto-<lang>.yml. See R/strings.R and i18n/strings.yml.
+  navbar:
+    background: primary
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/theme.scss
+    toc: false
+
+babelquarto:
+  languagelinks: navbar
+  mainlanguage: 'en'
+  languages: ['es', 'de', 'tr', 'it']
+  # Language names in the language switcher (each in its own language).
+  languagecodes:
+  - name: en
+    text: "English"
+  - name: es
+    text: "Español"
+  - name: de
+    text: "Deutsch"
+  - name: tr
+    text: "Türkçe"
+  - name: it
+    text: "Italiano"
+
+lang: en
