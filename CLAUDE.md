@@ -225,7 +225,7 @@ El sitio lo usan personas en Alemania; minimizar datos personales y terceros:
 - No usar analytics ni trackers en v1.0.
 - Fuentes auto-hospedadas; portadas de Google Books: evaluar descargarlas y servirlas desde el repo en vez de enlazarlas.
 - Página **Privacy**: entrega los bullets de lo que debe cubrir (qué datos se recogen con Google Forms, para qué, dónde se guardan, qué terceros carga el sitio, cómo pedir que se borre una review). El texto lo escribe el mantenedor (§2.1). No es asesoría legal.
-- **Impressum:** sí, con dirección c/o Universität Bielefeld. Página propia enlazada desde el footer. Estructura pendiente de una referencia (§13).
+- **Impressum:** no se hace en v1.0 (no hay referencia). Nota para el futuro: si se agrega, usar dirección c/o Universität Bielefeld y enlazarlo desde el footer.
 - El form de reviews incluye un checkbox de consentimiento de publicación.
 
 ## 9. Flujo de actualización (manual)
@@ -272,9 +272,8 @@ Comentarios en el sitio · red de conexiones · Sankey de idiomas/géneros, prop
 ## 13. Decisiones abiertas (preguntar al mantenedor antes de implementarlas)
 
 1. ¿`in_uni_bibliothek_lan` reemplaza a `in_uni_bibliothek_EN/DE/ORIGINAL`?
-2. Referencia para la estructura del Impressum (la página sugerida, inkdropjournal.com, no tiene Impressum enlazado).
-3. Email de contacto para unirse al club.
-4. Acceso al Google Sheet desde el pipeline (OAuth local, o compartir "cualquiera con el link puede ver" + `gs4_deauth()`; en ese caso mover `notes` fuera de la hoja).
+2. Email de contacto para unirse al club.
+3. Acceso al Google Sheet desde el pipeline (OAuth local, o compartir "cualquiera con el link puede ver" + `gs4_deauth()`; en ese caso mover `notes` fuera de la hoja).
 
 ## 14. Plan por fases
 
@@ -285,4 +284,4 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 3. **Estantería y catálogo filtrable** (§6.2). Hito: filtrar en el celular responde preguntas tipo "libros de terror".
 4. **Explore:** mapas, estadísticas (a)–(f), descriptivos de `summary`, botón "Mostrar". Hito: cifras coinciden con la hoja.
 5. **Reviews y formularios:** páginas de reviews aprobadas, botón "Mandar review" con libro preseleccionado. Hito: una review de prueba aparece publicada.
-6. **Cierre:** Data, Privacy, Impressum, CONTRIBUTING, plantillas de issue, `textos-pendientes.md` y `strings.yml` completos. Hito: checklist de §12.
+6. **Cierre:** Data, Privacy, CONTRIBUTING, plantillas de issue, `textos-pendientes.md` y `strings.yml` completos. Hito: checklist de §12.
