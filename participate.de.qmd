@@ -1,9 +1,12 @@
 ---
 title: "[TEXTO PENDIENTE: participate-title]"
+include-in-header: _includes/vendor-js.html
 ---
 
-<!-- Page stub (de). Texts: see docs/textos-pendientes.md -->
+<!-- Page (de). Texts: see docs/textos-pendientes.md -->
 
 [TEXTO PENDIENTE: participate-intro]
+
+{{< include _includes/participate-app.md >}}
 
 [TEXTO PENDIENTE: participate-join]

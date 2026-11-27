@@ -294,3 +294,13 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 - **babelquarto, traducción faltante:** si una página no tiene `*.<idioma>.qmd`, no existe en ese idioma (404 desde el menú) y el selector oculta ese idioma. Por eso las reviews se escriben una vez por idioma con el mismo texto.
 - **Turco:** Quarto trae `_language-tr.yml` (le faltan 5 claves menores, que salen en inglés).
 - **Tema:** `cosmo` + `assets/theme.scss`; `$web-font-path: false` evita que cosmo cargue Google Fonts.
+
+## 16. Decisiones técnicas tomadas (fases 3–6, rama de trabajo)
+
+- **Sin APIs por ahora:** `build.R` lee `tests/testthat/fixtures/master_list_sample.csv` y `reviews_sample.csv`. Sin columna `book_id`, asigna ids **provisionales** por título y lo avisa en el reporte. La fase 2 reemplaza esto por Google Sheets + Wikidata + Google Books + DeepL.
+- **Sin CDN:** el OJS de Quarto baja Plot/Inputs/d3/marked de `cdn.jsdelivr.net`. Se usan copias locales (`assets/js/vendor/`) cargadas con `_includes/vendor-js.html`, y `assets/js/helpers.js` es un script clásico (`window.bbc`), no un módulo: las celdas OJS `import` hacen que Quarto baje `marked` del CDN.
+- **Código OJS compartido:** `_includes/*-app.md` (babelquarto borra los `.qmd` de otros idiomas, pero no los `.md`). Leyenda del asterisco: `_includes/legend-asterisk.<idioma>.md`.
+- **Nombres de países e idiomas:** `Intl.DisplayNames` del navegador (sin textos que mantener). Regiones y estaciones: claves en `i18n/strings.yml`.
+- **Mapa:** Natural Earth 1:110m simplificado (`data/lookup/world.geojson`, dominio público). Regiones ONU M49 desde la misma fuente (`data/lookup/regions_m49.csv`).
+- **Formularios:** URLs en `data/forms.yml`; sin URL, los botones "Mandar review" llevan a Participate.
+- **Reviews:** solo `approved` y `consent` TRUE; slug = título + hash CRC32 de fecha y nombre; páginas en `reviews/<slug>/` (generadas, fuera de git); texto escapado (sin Markdown/HTML de los miembros).

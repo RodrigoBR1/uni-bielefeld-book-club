@@ -67,3 +67,86 @@ $latin-ext: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0
 // ---- Layout tweaks (mobile first) ----
 .navbar-title { font-family: $headings-font-family; }
 
+
+// ---- Book cards, filters and figures (Books, Explore, Reviews) ----
+// One column on phones, more columns on wider screens.
+.bbc-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: .25rem 1rem;
+  margin-bottom: 1rem;
+  @media (min-width: 576px) { grid-template-columns: 1fr 1fr; }
+  form { width: 100%; }
+  > form { display: contents; }  // Inputs.form: lay out its inputs in the grid
+  label { font-weight: 600; }
+}
+
+.bbc-more-filters {
+  margin-bottom: 1rem;
+  summary { cursor: pointer; color: $accent; font-weight: 600; margin-bottom: .5rem; }
+}
+
+.bbc-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  @media (min-width: 768px) { grid-template-columns: 1fr 1fr; }
+}
+
+.bbc-card {
+  display: flex;
+  gap: .75rem;
+  padding: .9rem 1rem;
+  background: lighten($paper, 2%);
+  border: 1px solid darken($paper, 10%);
+  border-left: 4px solid $muted;
+  border-radius: .5rem;
+  &.bbc-status-selected { border-left-color: $accent; }
+  &.bbc-status-read     { border-left-color: $bar; }
+}
+.bbc-card-body { flex: 1; min-width: 0; }
+.bbc-cover { width: 72px; height: auto; align-self: flex-start; border-radius: .25rem; }
+.bbc-card-top { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; font-size: .85rem; }
+.bbc-code { font-weight: 700; color: $accent-dark; }
+.bbc-badge {
+  padding: .05rem .5rem;
+  border-radius: 1rem;
+  background: darken($paper, 8%);
+  color: $ink;
+}
+.bbc-badge-candidate { background: $accent; color: #fff; }
+.bbc-title { font-size: 1.15rem; margin: .35rem 0 .1rem; }
+.bbc-author { color: $muted; margin-bottom: .4rem; }
+.bbc-fields {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0 .6rem;
+  font-size: .9rem;
+  margin-bottom: .4rem;
+  > div { display: contents; }  // each label/value pair sits in a <div>
+  dt { font-weight: 600; }
+  dd { margin: 0; }
+}
+.bbc-synopsis { margin-bottom: .5rem; summary { cursor: pointer; color: $accent; } }
+.bbc-muted, .bbc-note { color: $muted; font-size: .9rem; }
+.bbc-count { font-weight: 600; }
+.bbc-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+.bbc-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+  gap: .75rem;
+  margin-bottom: 1rem;
+}
+.bbc-stat {
+  display: flex;
+  flex-direction: column;
+  padding: .6rem .8rem;
+  border: 1px solid darken($paper, 10%);
+  border-radius: .5rem;
+  font-size: .85rem;
+}
+.bbc-stat-value { font-family: $headings-font-family; font-size: 1.6rem; font-weight: 600; }
+
+// Tables (Data page) scroll sideways on phones instead of breaking the layout.
+.cell-output-display table, main table { display: block; overflow-x: auto; }

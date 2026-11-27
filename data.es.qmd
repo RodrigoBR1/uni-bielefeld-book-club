@@ -2,6 +2,59 @@
 title: "[TEXTO PENDIENTE: data-title]"
 ---
 
-<!-- Page stub (es). Texts: see docs/textos-pendientes.md -->
+<!-- Page (es). Texts: see docs/textos-pendientes.md -->
 
 [TEXTO PENDIENTE: data-intro]
+
+{{< include _includes/legend-asterisk.es.md >}}
+
+## [TEXTO PENDIENTE: data-sources-title]
+
+[TEXTO PENDIENTE: data-sources]
+
+## [TEXTO PENDIENTE: data-fields-title]
+
+```{r}
+#| echo: false
+#| output: asis
+for (f in list.files("R", full.names = TRUE)) source(f)
+cat(data_page_table("es"), sep = "\n")
+```
+
+## [TEXTO PENDIENTE: data-precedence-title]
+
+[TEXTO PENDIENTE: data-precedence]
+
+## [TEXTO PENDIENTE: data-matching-title]
+
+[TEXTO PENDIENTE: data-matching]
+
+## [TEXTO PENDIENTE: data-normalization-title]
+
+[TEXTO PENDIENTE: data-normalization]
+
+## [TEXTO PENDIENTE: data-stats-title]
+
+[TEXTO PENDIENTE: data-stats]
+
+## [TEXTO PENDIENTE: data-cache-title]
+
+[TEXTO PENDIENTE: data-cache]
+
+## [TEXTO PENDIENTE: data-limitations-title]
+
+[TEXTO PENDIENTE: data-limitations]
+
+## [TEXTO PENDIENTE: data-licenses-title]
+
+[TEXTO PENDIENTE: data-licenses]
+
+## [TEXTO PENDIENTE: data-contribute-title]
+
+[TEXTO PENDIENTE: data-contribute]
+
+```{r}
+#| echo: false
+#| output: asis
+cat(data_page_links("es"), sep = "\n")
+```

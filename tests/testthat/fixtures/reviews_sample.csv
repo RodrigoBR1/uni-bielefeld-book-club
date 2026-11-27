@@ -1,0 +1,7 @@
+timestamp,name,book,rating,review,consent,approved
+2026-10-02 18:30:00,Test reader A,Pedro Paramo,5,"[test review 1]
+
+[second paragraph with *markdown* and <b>html</b>]",TRUE,TRUE
+2026-10-05 09:12:00,Test reader B,Orlando,3,[test review 2],TRUE,TRUE
+2026-10-06 10:00:00,Test reader C,Orlando,4,[test review 3: not approved],TRUE,FALSE
+2026-10-07 11:00:00,Test reader D,Carmilla,2,[test review 4: no consent],FALSE,TRUE

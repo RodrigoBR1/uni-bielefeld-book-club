@@ -1,7 +1,10 @@
 ---
 title: "[TEXTO PENDIENTE: reviews-title]"
+include-in-header: _includes/vendor-js.html
 ---
 
-<!-- Page stub (it). Texts: see docs/textos-pendientes.md -->
+<!-- Page (it). Texts: see docs/textos-pendientes.md -->
 
 [TEXTO PENDIENTE: reviews-intro]
+
+{{< include _includes/reviews-app.md >}}

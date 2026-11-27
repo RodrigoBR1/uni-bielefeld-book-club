@@ -1,7 +1,5 @@
 # Tests for R/strings.R and R/navbar.R
-# Run all tests with: Rscript -e 'testthat::test_dir("tests/testthat")'
-source(test_path("../../R/strings.R"))
-source(test_path("../../R/navbar.R"))
+# Run all tests with: Rscript tests/run-tests.R
 
 strings <- list(
   `nav-home`  = list(note = "x", en = "Home", es = ""),

@@ -5,9 +5,17 @@ project:
   type: website
   output-dir: _site
   # Only .qmd pages are rendered (CLAUDE.md, README.md and docs/ stay out).
-  # Later phases will add e.g. "reviews/**/*.qmd" here.
   render:
     - "*.qmd"
+    - "reviews/*/index.qmd"
+  # Files read by the pages in the browser (copied to every language).
+  resources:
+    - assets/js/
+    - data/books.json
+    - data/reviews.json
+    - data/ui_strings.json
+    - data/site.json
+    - data/lookup/world.geojson
 
 website:
   # >>> Site name: change it here only (placeholder until there is a final name).

@@ -1,7 +1,12 @@
 ---
 title: "[TEXTO PENDIENTE: books-title]"
+include-in-header: _includes/vendor-js.html
 ---
 
-<!-- Page stub (en). Texts: see docs/textos-pendientes.md -->
+<!-- Page (en). Texts: see docs/textos-pendientes.md -->
 
 [TEXTO PENDIENTE: books-intro]
+
+{{< include _includes/legend-asterisk.en.md >}}
+
+{{< include _includes/books-app.md >}}

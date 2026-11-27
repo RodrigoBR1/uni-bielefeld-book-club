@@ -1,7 +1,12 @@
 ---
 title: "[TEXTO PENDIENTE: explore-title]"
+include-in-header: _includes/vendor-js.html
 ---
 
-<!-- Page stub (tr). Texts: see docs/textos-pendientes.md -->
+<!-- Page (tr). Texts: see docs/textos-pendientes.md -->
 
 [TEXTO PENDIENTE: explore-intro]
+
+{{< include _includes/legend-asterisk.tr.md >}}
+
+{{< include _includes/explore-app.md >}}

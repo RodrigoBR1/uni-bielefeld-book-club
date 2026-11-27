@@ -2,6 +2,22 @@
 title: "[TEXTO PENDIENTE: privacy-title]"
 ---
 
-<!-- Page stub (de). Texts: see docs/textos-pendientes.md -->
+<!-- Page (de). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: privacy-draft]
+[TEXTO PENDIENTE: privacy-intro]
+
+## [TEXTO PENDIENTE: privacy-forms-title]
+
+[TEXTO PENDIENTE: privacy-forms]
+
+## [TEXTO PENDIENTE: privacy-third-parties-title]
+
+[TEXTO PENDIENTE: privacy-third-parties]
+
+## [TEXTO PENDIENTE: privacy-delete-title]
+
+[TEXTO PENDIENTE: privacy-delete]
+
+## [TEXTO PENDIENTE: privacy-contact-title]
+
+[TEXTO PENDIENTE: privacy-contact]

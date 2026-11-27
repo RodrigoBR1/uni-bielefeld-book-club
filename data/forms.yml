@@ -1,0 +1,13 @@
+# Links to the two Google Forms (filled in by the maintainer).
+# While a URL is empty, the buttons point to the Participate page.
+
+# Review form ("Send review"): the normal link of the form
+# (https://docs.google.com/forms/d/e/.../viewform).
+review_form_url: ""
+# Number of the "book" question, to open the form with the book already
+# chosen (pre-filled link). In Google Forms: menu > "Get pre-filled link",
+# fill in the book, copy the link and take the number after "entry."
+review_form_book_entry: ""
+
+# Book proposal form.
+proposal_form_url: ""
