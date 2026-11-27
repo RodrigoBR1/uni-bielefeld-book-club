@@ -21,6 +21,8 @@ La votación **no** ocurre en el sitio: el sitio solo facilita votar en WhatsApp
 - **Mobile first:** la mayoría llega desde un link en WhatsApp, en el celular.
 - **El repo es público** (requisito de GitHub Pages gratis). Nada privado en el repo: ni secretos ni datos personales que no se vayan a publicar.
 - **Los textos los escribe el mantenedor.** Ver §2.1.
+- **Trabaja solo dentro de la carpeta del repo.** No leas carpetas vecinas ni superiores. Si falta contexto, pídelo.
+- **Este archivo es la única fuente de instrucciones y decisiones.** Cuando se tome una decisión nueva, actualiza este archivo en vez de crear otro.
 
 ### 2.1 Textos escritos: solo bullets, nunca prosa
 
@@ -48,9 +50,9 @@ Excepciones: los comentarios de código, los mensajes del reporte del build y la
 | Pieza | Herramienta | Notas |
 |---|---|---|
 | Sitio | Quarto website + `{babelquarto}` | Idioma principal `en`; idiomas adicionales `es`, `de`, `tr`, `it`, con selector de idioma. |
-| Hosting | GitHub Pages, `https://<usuario>.github.io/<repo>/` | Se sirve desde un **subpath**. Leer la vignette de babelquarto "Local rendering and publishing to subpath-based sites" antes de configurar el deploy. |
+| Hosting | GitHub Pages, `https://rodrigobr1.github.io/uni-bielefeld-book-club/` (repo `RodrigoBR1/uni-bielefeld-book-club`) | Se sirve desde un **subpath**. Leer la vignette de babelquarto "Local rendering and publishing to subpath-based sites" antes de configurar el deploy. |
 | Datos de libros | Google Sheets (lista maestra curada por los organizadores), leído con `{googlesheets4}` | Autenticación local con la cuenta del mantenedor. |
-| Datos de autores y obras | Wikidata (API/SPARQL pública, sin key) | País del autor, idioma original de la obra y género del autor/a. Ver §4.2. |
+| Datos de autores y obras | Wikidata (API/SPARQL pública, sin key) | País del autor, idioma original de la obra y género del autor/a. Ver §4.2. User-Agent: nombre del proyecto + URL del repo (sin email). |
 | Sinopsis, portada, metadatos | Google Books API (`/books/v1/volumes`) | API key gratis en `.Renviron` como `GOOGLE_BOOKS_API_KEY`. Si no está disponible, dale al usuario instrucciones para definir la variable de entorno. Cuota por defecto aprox. 1.000 consultas/día: cachear siempre. |
 | Traducción de sinopsis | DeepL API (plan gratuito) | Key en `.Renviron` como `DEEPL_API_KEY`. En→es/de/tr/it. El límite gratuito es de caracteres (y en cuentas nuevas puede ser un total que no se reinicia): **traducir cada texto una sola vez y cachear**. |
 | Formularios | Google Forms (2) | Propuestas de libros y reviews. Cada uno escribe en su propia hoja. |
@@ -65,7 +67,7 @@ Notas de babelquarto:
 
 ### 4.1 Fuentes
 
-1. **Lista maestra de libros** (Google Sheet existente, curado a mano). Es la única fuente de verdad sobre qué libros aparecen en el sitio. **El mantenedor te pasará su estructura actual: no asumas columnas, pregunta y propón un mapeo.**
+1. **Lista maestra de libros** (Google Sheet existente, curado a mano). Es la única fuente de verdad sobre qué libros aparecen en el sitio. Estructura y mapeo en §4.7. Muestra sin columna `notes`: `tests/testthat/fixtures/master_list_sample.csv` (los `.xlsx` no se suben al repo).
 2. **Hoja de propuestas** (respuestas del Google Form de propuestas). Es bruta: los organizadores pasan a mano a la lista maestra lo que corresponda. El pipeline **no** la publica directamente.
 3. **Hoja de reviews** (respuestas del Google Form de reviews) con una columna `approved` que marcan los organizadores. Solo se publican las filas con `approved = TRUE`.
 
@@ -75,15 +77,18 @@ Tres campos se buscan en Wikidata y cada uno tiene una columna manual en la list
 
 | Campo | Wikidata | Columna manual |
 |---|---|---|
-| País del autor | ciudadanía del autor (`P27`) | `author_country` |
-| Idioma original de la obra | idioma de la obra (`P407`) | `original_language` |
+| País del autor | ciudadanía del autor (`P27`) | `country_ref` |
+| Idioma original de la obra | idioma de la obra (`P407`) | `language_pub` |
 | Género del autor/a | sexo o género (`P21`) | `author_gender` |
 
 - Formatos: país en ISO 3166-1 alpha-2 (`AR`, `DE`) e idioma en ISO 639-1 (`es`, `de`). Si la hoja usa nombres en texto libre, normalizar en el pipeline con una tabla de equivalencias versionada en el repo.
 - Género del autor/a: usar todos los valores que trae Wikidata (no solo masculino/femenino) y mostrar "desconocido" cuando falta.
 - Wikidata se consulta **en cada build** para tener los datos al día (no tiene cuota estricta, pero hay que identificarse con un User-Agent y no saturar). La caché sirve de respaldo si Wikidata falla.
 - Match: libro → obra en Wikidata (título + autor) → autor. Si el match es ambiguo o no existe, dejar vacío y listarlo en el reporte del build para que los organizadores llenen la columna manual. Columna opcional `wikidata_id` para forzar el match.
-- Si el autor tiene varias ciudadanías, **decisión abierta** (§13): ¿se usa la primera o se muestran todas?
+- `country_ref` es el país que el libro **representa en el club**; la ciudadanía de Wikidata es solo una aproximación (con `*`) cuando la columna está vacía.
+- Si el autor tiene varias ciudadanías, se usan **todas**, separadas por `;`.
+- Tabla de equivalencias versionada para países (texto libre y países históricos de Wikidata, ej. Imperio ruso → `RU`) e idiomas.
+- `language_pub` lo mantiene el mantenedor a mano (es parte del ejercicio del club).
 
 Columnas de override sugeridas (opcionales):
 - `google_books_id`: para forzar el match correcto cuando la búsqueda falla.
@@ -122,6 +127,31 @@ Columnas de override sugeridas (opcionales):
 - En los gráficos agregados (mapas y estadísticas), la leyenda indica cuántos de los valores usados son automáticos, si es posible (ej. "62 % de los países vienen de Wikidata*").
 - Implementarlo en un solo helper (R y/o OJS), no repetido en cada página.
 
+### 4.7 Estructura de la lista maestra
+
+Pestaña `all_suggested_books_meetings`. Una fila = un libro propuesto en una sesión; un libro puede repetirse en varias sesiones.
+
+| Columna | Uso |
+|---|---|
+| `session` | Número de la junta en que se propuso/votó. |
+| `book_id` (nueva, manual) | Número estable que se repite en todas las filas del mismo libro. Es el código de votación (`#12`). |
+| `title`, `author` | Manuales, sin `*`. |
+| `country_ref` | País que el libro representa en el club. Manual, gana sobre Wikidata `P27`. |
+| `language_pub` | Idioma de la publicación original. Manual (texto libre → ISO 639-1). |
+| `year_pub` | Año de publicación **original**. |
+| `was_selected` | TRUE si el libro fue seleccionado alguna vez (incluye los ya leídos). |
+| `date_meeting` | Fecha de la junta. Fecha de selección = `date_meeting` − intervalo medio entre juntas (mismo cálculo que la pestaña `summary`, ≈ 1 mes). |
+| `genre` (nueva, manual) | Género literario. Respaldo: `categories` de Google Books (con `*`). |
+| `in_uni_bibliothek_lan` (nueva, manual) | Idiomas en que el libro está en la biblioteca de la uni, ISO 639-1 separados por `;` (ej. `en;de`). Se publica. |
+| `in_uni_bibliothek_EN/DE/ORIGINAL` | Se publican (decisión abierta §13: ¿las reemplaza `in_uni_bibliothek_lan`?). |
+| `notes` | **No se publica** ni se sube al repo. |
+
+- **Varios valores:** separador `;` en toda columna que pueda tener más de un valor (`country_ref`, `language_pub`, `genre`, `in_uni_bibliothek_lan`…).
+- **Estado:** seleccionado = `was_selected` TRUE; leído = seleccionado con `date_meeting` pasada; propuesto/recomendado = nunca seleccionado. Candidatos actuales = libros de la sesión más reciente sin seleccionar.
+- **Sesión en curso** (ej. la 14): filas incompletas son normales. El build avisa y sigue; solo se detiene si falta `book_id` o `title`.
+- Pestaña `summary`: fuente de estadísticas generales para la sección de descriptivos de Explore.
+- **Datos erróneos conocidos** (el mantenedor los corrige; el pipeline los ignora y los lista en el reporte; sirven como casos de test): fecha de "Ways of going home" (2026-12-08); "The Dangers of Smoking in Bed" seleccionado sin fecha; títulos duplicados con distinta grafía ("The passion according to GH", "The Master and Margarita"); "England" vs "United Kingdom"; nombres y títulos con errores de tipeo.
+
 ## 5. Formularios y reviews
 
 ### Form de propuestas
@@ -131,10 +161,10 @@ Campos:
 - Autor/a.
 - Opcionales: país del autor, año de publicación, idioma original, información adicional.
 
-Los datos de quien propone no se publican individualmente. **Decisión abierta:** ¿se muestran estadísticas agregadas (ej. propuestas por estatus)?
+Los datos de quien propone no se publican, ni siquiera como estadísticas agregadas por estatus.
 
 ### Form de reviews ("Mandar review")
-Campos propuestos (**confirmar con el mantenedor**): nombre o seudónimo (se publica), libro (lista desplegable de libros seleccionados), nota 1–5, texto de la review, checkbox de consentimiento de publicación.
+Campos (confirmados): nombre o seudónimo (se publica) · libro (lista desplegable de libros seleccionados) · nota 1–5 (5 = máximo), que en el sitio se muestra con íconos de libro 📚 en vez de estrellas · texto de la review · casilla "acepto que se publique".
 
 El botón **"Mandar review"** debe estar visible en: el listado de reviews, cada página de review, cada tarjeta de libro seleccionado en la estantería y la página Participate. Si es posible, el link abre el form con el libro ya preseleccionado (Google Forms permite links prellenados).
 
@@ -148,7 +178,7 @@ El botón **"Mandar review"** debe estar visible en: el listado de reviews, cada
 Navbar (en todos los idiomas):
 
 1. **Home:** qué es el club, próxima reunión, libro actual.
-2. **Books (Estantería):** tarjetas con portada, título, autor, código de votación, sinopsis desplegable y estado (propuesto/seleccionado/leído). Filtros por género, país del autor, idioma original y estado. Botón **"Copiar lista para WhatsApp"**, que genera un texto con los candidatos actuales y sus códigos, listo para pegar en el grupo.
+2. **Books (Estantería):** tarjetas con portada, título, autor, código de votación, sinopsis desplegable y estado (propuesto/seleccionado/leído). Disponibilidad en la biblioteca de la uni (idiomas). **Catálogo de todos los títulos filtrable por cualquier característica del dataset** (género, país, región, idioma original, década, estado, sesión, biblioteca…), para responder preguntas como "¿qué libros de terror se han recomendado?" o "¿qué libros de Portugal?". **No** hay botón "Copiar lista para WhatsApp".
 3. **Explore (mapas y estadísticas):**
    1. Mapa de frecuencia de libros recomendados según país del autor.
    2. Mapa de géneros literarios predominantes según país del autor leído.
@@ -159,9 +189,11 @@ Navbar (en todos los idiomas):
       - (d) por género del autor/a (Wikidata, actualizado en cada build);
       - (e) por idioma original de publicación (Wikidata o Google Books, ver §4.3);
       - (f) por quinquenio (5 años) o decenio (10 años) en que fue publicado.
-   4. Todas las estadísticas se pueden filtrar con un botón: **"Mostrar: Seleccionados | Recomendados | Todos"**.
+   4. Todas las estadísticas se pueden filtrar con un botón: **"Mostrar: Seleccionados | Recomendados | Todos"** (Seleccionados = `was_selected` TRUE; Recomendados = nunca seleccionados; Todos = ambos).
+   5. Descriptivos generales tomados de la pestaña `summary`.
+   - Definiciones: (a) año = año de publicación original; (b) regiones ONU M49 (tabla en el repo); (c) estaciones meteorológicas (dic–feb invierno, mar–may primavera, jun–ago verano, sep–nov otoño) sobre la fecha de selección; (f) decenio.
 4. **Reviews:** listado de reviews (filtrable por libro), página individual de cada review y botón "Mandar review".
-5. **Participate:** links/embeds a los dos formularios y cómo unirse al club (**decisión abierta:** ¿link público al grupo de WhatsApp o contacto por formulario/email para evitar spam?).
+5. **Participate:** links/embeds a los dos formularios y cómo unirse al club: **contacto indirecto por email** (dirección por definir), sin link público al grupo de WhatsApp.
 6. **Data (sobre los datos):** página que declara todas las especificaciones del pipeline de datos, en los 5 idiomas. Tú entregas la tabla de campos generada y los bullets de cada punto; el mantenedor escribe el texto (§2.1). Debe cubrir:
    - Fuentes (Google Sheets, Wikidata, Google Books, DeepL) y qué campo sale de cada una, con las propiedades de Wikidata usadas (`P27`, `P407`, `P21`).
    - Reglas de precedencia (manual > Wikidata > Google Books) y significado del asterisco (§4.6).
@@ -192,7 +224,8 @@ Tecnología de las visualizaciones (recomendación; puedes proponer otra justifi
 El sitio lo usan personas en Alemania; minimizar datos personales y terceros:
 - No usar analytics ni trackers en v1.0.
 - Fuentes auto-hospedadas; portadas de Google Books: evaluar descargarlas y servirlas desde el repo en vez de enlazarlas.
-- Página **Privacy**: entrega los bullets de lo que debe cubrir (qué datos se recogen con Google Forms, para qué, dónde se guardan, qué terceros carga el sitio, cómo pedir que se borre una review). El texto lo escribe el mantenedor (§2.1). No es asesoría legal. Preguntar si necesitan Impressum.
+- Página **Privacy**: entrega los bullets de lo que debe cubrir (qué datos se recogen con Google Forms, para qué, dónde se guardan, qué terceros carga el sitio, cómo pedir que se borre una review). El texto lo escribe el mantenedor (§2.1). No es asesoría legal.
+- **Impressum:** sí, con dirección c/o Universität Bielefeld. Página propia enlazada desde el footer. Estructura pendiente de una referencia (§13).
 - El form de reviews incluye un checkbox de consentimiento de publicación.
 
 ## 9. Flujo de actualización (manual)
@@ -226,7 +259,7 @@ Comentarios en el sitio · red de conexiones · Sankey de idiomas/géneros, prop
 
 - [ ] El sitio está publicado en GitHub Pages bajo el subpath y funciona en los 5 idiomas con selector.
 - [ ] `build.R` corre de principio a fin desde cero (con la caché versionada) sin errores.
-- [ ] La estantería muestra todos los libros de la lista maestra, con filtros y el botón de WhatsApp funcionando.
+- [ ] La estantería muestra todos los libros de la lista maestra, con el catálogo filtrable por cualquier característica.
 - [ ] Los mapas y las estadísticas de §6.3 muestran los datos correctos, responden al botón "Mostrar" y son usables en el celular.
 - [ ] Las reviews aprobadas se publican y el botón "Mandar review" está en todos los lugares de §5.
 - [ ] Todo valor de Wikidata o Google Books aparece con `*` y la leyenda correspondiente; los valores manuales no lo llevan.
@@ -238,15 +271,18 @@ Comentarios en el sitio · red de conexiones · Sankey de idiomas/géneros, prop
 
 ## 13. Decisiones abiertas (preguntar al mantenedor antes de implementarlas)
 
-1. Estructura exacta de la lista maestra en Google Sheets (el mantenedor la entregará). Para las estadísticas hace falta, como mínimo, la **fecha (o mes) de selección** de cada libro.
-2. Género literario: ¿columna manual en el Sheet, `categories` de Google Books o manual con respaldo de la API? (Las categorías de Google suelen ser genéricas, tipo "Fiction".)
-3. Estadística (a) "por año": ¿año en que se propuso/seleccionó el libro o año de publicación? (El de publicación ya está en (f).)
-4. Estadística (b) "por región": ¿qué regiones? (continentes, regiones de la ONU u otra agrupación propia).
-5. Estadística (c) estaciones: ¿por fechas astronómicas o meteorológicas (dic–feb = invierno, etc.)?
-6. Estadística (f): ¿quinquenio, decenio o un selector para elegir?
-7. Autores con varias ciudadanías: ¿la primera o todas?
-8. Campos finales del form de reviews.
-9. ¿Estadísticas agregadas de propuestas por estatus?
-10. Cómo unirse: ¿link público a WhatsApp o contacto indirecto?
-11. Nombre del repo (define la URL).
-12. ¿Necesitan Impressum?
+1. ¿`in_uni_bibliothek_lan` reemplaza a `in_uni_bibliothek_EN/DE/ORIGINAL`?
+2. Referencia para la estructura del Impressum (la página sugerida, inkdropjournal.com, no tiene Impressum enlazado).
+3. Email de contacto para unirse al club.
+4. Acceso al Google Sheet desde el pipeline (OAuth local, o compartir "cualquiera con el link puede ver" + `gs4_deauth()`; en ese caso mover `notes` fuera de la hoja).
+
+## 14. Plan por fases
+
+Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarla (resumen en español) y esperar la confirmación del mantenedor antes de seguir. Explicar brevemente lo que no sea R.
+
+1. **Esqueleto y deploy:** Quarto + babelquarto (en/es/de/tr/it), `{renv}`, SCSS, fuentes locales, páginas con placeholders y deploy a GitHub Pages bajo el subpath. Hito: el sitio abre en el celular y cambia de idioma.
+2. **Pipeline:** `build.R` (Sheet → validación → Wikidata → Google Books → DeepL → caché → `books.json`), `data/schema.yml`, tablas de equivalencias ISO/M49, tests. Hito: el build termina con reporte y los tests pasan.
+3. **Estantería y catálogo filtrable** (§6.2). Hito: filtrar en el celular responde preguntas tipo "libros de terror".
+4. **Explore:** mapas, estadísticas (a)–(f), descriptivos de `summary`, botón "Mostrar". Hito: cifras coinciden con la hoja.
+5. **Reviews y formularios:** páginas de reviews aprobadas, botón "Mandar review" con libro preseleccionado. Hito: una review de prueba aparece publicada.
+6. **Cierre:** Data, Privacy, Impressum, CONTRIBUTING, plantillas de issue, `textos-pendientes.md` y `strings.yml` completos. Hito: checklist de §12.
