@@ -25,6 +25,8 @@ write_navbar_profiles(strings, langs)
 # For publishing, babelquarto must know the public URL (with subpath),
 # otherwise the language links break online. For local preview it must
 # be empty, so links work on localhost.
+cat("Rendering the site in 5 languages. This takes a few minutes; the last step\n",
+    "(adding the language links) prints nothing for 1-2 minutes. Please wait.\n")
 babelquarto::render_website(site_url = if (preview) "" else site_url)
 
 # ---- 3. Report ----
@@ -45,8 +47,8 @@ if (length(pending) > 0) {
 cat("Output folder:", output_dir, "\n")
 
 if (preview) {
-  cat("Preview: serving", output_dir, "(stop with Ctrl+C)\n")
-  servr::httw(output_dir)
+  cat("Preview: open http://127.0.0.1:4321 in your browser (stop with Ctrl+C)\n")
+  servr::httw(output_dir, port = 4321, browser = TRUE)
 } else {
   cat("To publish: quarto publish gh-pages --no-render (see README / docs/textos-pendientes.md)\n")
 }
