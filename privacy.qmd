@@ -1,23 +1,23 @@
 ---
-title: "[TEXTO PENDIENTE: privacy-title]"
+title: "[PENDING TEXT: privacy-title]"
 ---
 
 <!-- Page (en). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: privacy-intro]
+[PENDING TEXT: privacy-intro]
 
-## [TEXTO PENDIENTE: privacy-forms-title]
+## [PENDING TEXT: privacy-forms-title]
 
-[TEXTO PENDIENTE: privacy-forms]
+[PENDING TEXT: privacy-forms]
 
-## [TEXTO PENDIENTE: privacy-third-parties-title]
+## [PENDING TEXT: privacy-third-parties-title]
 
-[TEXTO PENDIENTE: privacy-third-parties]
+[PENDING TEXT: privacy-third-parties]
 
-## [TEXTO PENDIENTE: privacy-delete-title]
+## [PENDING TEXT: privacy-delete-title]
 
-[TEXTO PENDIENTE: privacy-delete]
+[PENDING TEXT: privacy-delete]
 
-## [TEXTO PENDIENTE: privacy-contact-title]
+## [PENDING TEXT: privacy-contact-title]
 
-[TEXTO PENDIENTE: privacy-contact]
+[PENDING TEXT: privacy-contact]

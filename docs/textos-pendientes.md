@@ -1,6 +1,6 @@
 # Textos pendientes
 
-Una entrada por texto. El mantenedor escribe el texto; Claude solo deja el placeholder `[TEXTO PENDIENTE: <id>]` y estos bullets (CLAUDE.md §2.1).
+Una entrada por texto. El mantenedor escribe el texto; Claude solo deja el placeholder `[PENDING TEXT: <id>]` y estos bullets (CLAUDE.md §2.1).
 
 Las etiquetas cortas de la interfaz (menú, botones, filtros) no van aquí: están en `i18n/strings.yml`.
 
@@ -266,3 +266,12 @@ Las etiquetas cortas de la interfaz (menú, botones, filtros) no van aquí: est�
   - Campos de los datos: `data/schema.yml` (también genera la tabla de la página Data).
   - Las librerías JS y las fuentes están copiadas en el repo (sin CDN) por privacidad.
   - Las páginas de reviews (`reviews/<slug>/`) se generan en cada build y no se suben a `main`.
+
+### participate-quote-intro
+- Página: Participate · Idiomas: en, es, de, tr, it.
+- Propósito: presentar la cita de bienvenida (homenaje) que aparece justo debajo.
+- Bullets:
+  - La cita sale de `data/quotes.yml` (id `ciudad-de-piedra`): Matiah Chinaski, "CIUDAD DE PIEDRA", La Brígida Orquesta (2026).
+  - Se muestra en su idioma original (español) en todas las versiones del sitio.
+  - Debajo va el crédito y un link para escucharla (etiqueta `quote-source` en `i18n/strings.yml`; link en el campo `source`).
+- Restricciones: 1 frase corta.

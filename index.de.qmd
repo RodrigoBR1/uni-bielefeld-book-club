@@ -1,11 +1,11 @@
 ---
-title: "[TEXTO PENDIENTE: home-title]"
+title: "[PENDING TEXT: home-title]"
 ---
 
 <!-- Page stub (de). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: home-intro]
+[PENDING TEXT: home-intro]
 
-[TEXTO PENDIENTE: home-next-meeting]
+[PENDING TEXT: home-next-meeting]
 
-[TEXTO PENDIENTE: home-current-book]
+[PENDING TEXT: home-current-book]

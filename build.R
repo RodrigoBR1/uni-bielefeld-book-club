@@ -86,7 +86,7 @@ if (nrow(missing) > 0) {
 text_files <- c(list.files(".", pattern = "\\.qmd$", recursive = TRUE),
                 list.files("_includes", pattern = "\\.md$", full.names = TRUE))
 text <- unlist(lapply(text_files, brio::read_lines))
-pending <- unique(unlist(regmatches(text, gregexpr("\\[TEXTO PENDIENTE: [a-z0-9-]+\\]", text))))
+pending <- unique(unlist(regmatches(text, gregexpr("\\[PENDING TEXT: [a-z0-9-]+\\]", text))))
 if (length(pending) > 0) {
   cat(sprintf("Pending text placeholders: %d IDs (see docs/textos-pendientes.md)\n", length(pending)))
 }

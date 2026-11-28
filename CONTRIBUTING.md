@@ -1,17 +1,17 @@
-# [TEXTO PENDIENTE: contributing-title]
+# [PENDING TEXT: contributing-title]
 
-[TEXTO PENDIENTE: contributing-intro]
+[PENDING TEXT: contributing-intro]
 
-## [TEXTO PENDIENTE: contributing-wrong-data-title]
+## [PENDING TEXT: contributing-wrong-data-title]
 
-[TEXTO PENDIENTE: contributing-wrong-data]
+[PENDING TEXT: contributing-wrong-data]
 
-## [TEXTO PENDIENTE: contributing-suggestion-title]
+## [PENDING TEXT: contributing-suggestion-title]
 
-[TEXTO PENDIENTE: contributing-suggestion]
+[PENDING TEXT: contributing-suggestion]
 
-## [TEXTO PENDIENTE: contributing-pr-title]
+## [PENDING TEXT: contributing-pr-title]
 
-[TEXTO PENDIENTE: contributing-pr]
+[PENDING TEXT: contributing-pr]
 
 <!-- Bullets for these texts: docs/textos-pendientes.md, IDs "contributing-*". -->

@@ -1,10 +1,10 @@
 ---
-title: "[TEXTO PENDIENTE: reviews-title]"
+title: "[PENDING TEXT: reviews-title]"
 include-in-header: _includes/vendor-js.html
 ---
 
 <!-- Page (tr). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: reviews-intro]
+[PENDING TEXT: reviews-intro]
 
 {{< include _includes/reviews-app.md >}}

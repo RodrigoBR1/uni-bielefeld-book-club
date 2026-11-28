@@ -1,12 +1,12 @@
 # Issue form "Suggestion" (CLAUDE.md §10).
 # Texts: docs/textos-pendientes.md, IDs "issue-suggestion-*".
-name: "[TEXTO PENDIENTE: issue-suggestion-name]"
-description: "[TEXTO PENDIENTE: issue-suggestion-description]"
+name: "[PENDING TEXT: issue-suggestion-name]"
+description: "[PENDING TEXT: issue-suggestion-description]"
 labels: ["sugerencia"]
 body:
   - type: textarea
     id: sugerencia
     attributes:
-      label: "[TEXTO PENDIENTE: issue-suggestion-text]"
+      label: "[PENDING TEXT: issue-suggestion-text]"
     validations:
       required: true

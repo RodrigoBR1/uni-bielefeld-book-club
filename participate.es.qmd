@@ -1,12 +1,21 @@
 ---
-title: "[TEXTO PENDIENTE: participate-title]"
+title: "[PENDING TEXT: participate-title]"
 include-in-header: _includes/vendor-js.html
 ---
 
 <!-- Page (es). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: participate-intro]
+[PENDING TEXT: participate-quote-intro]
+
+```{r}
+#| echo: false
+#| output: asis
+for (f in list.files("R", full.names = TRUE)) source(f)
+cat(quote_block("ciudad-de-piedra", "es"), sep = "\n")
+```
+
+[PENDING TEXT: participate-intro]
 
 {{< include _includes/participate-app.md >}}
 
-[TEXTO PENDIENTE: participate-join]
+[PENDING TEXT: participate-join]

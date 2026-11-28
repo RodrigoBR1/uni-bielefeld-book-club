@@ -1,20 +1,20 @@
 # Issue form "Wrong data" (CLAUDE.md §10). Fields: book, field, correct value, source.
 # Texts: docs/textos-pendientes.md, IDs "issue-data-*".
-name: "[TEXTO PENDIENTE: issue-data-name]"
-description: "[TEXTO PENDIENTE: issue-data-description]"
+name: "[PENDING TEXT: issue-data-name]"
+description: "[PENDING TEXT: issue-data-description]"
 labels: ["dato-incorrecto"]
 body:
   - type: input
     id: libro
     attributes:
-      label: "[TEXTO PENDIENTE: issue-data-book]"
-      description: "[TEXTO PENDIENTE: issue-data-book-help]"
+      label: "[PENDING TEXT: issue-data-book]"
+      description: "[PENDING TEXT: issue-data-book-help]"
     validations:
       required: true
   - type: dropdown
     id: campo
     attributes:
-      label: "[TEXTO PENDIENTE: issue-data-field]"
+      label: "[PENDING TEXT: issue-data-field]"
       # Field names from data/schema.yml (the ones that can be wrong).
       options:
         - title
@@ -32,13 +32,13 @@ body:
   - type: input
     id: valor-correcto
     attributes:
-      label: "[TEXTO PENDIENTE: issue-data-correct-value]"
+      label: "[PENDING TEXT: issue-data-correct-value]"
     validations:
       required: true
   - type: input
     id: fuente
     attributes:
-      label: "[TEXTO PENDIENTE: issue-data-source]"
-      description: "[TEXTO PENDIENTE: issue-data-source-help]"
+      label: "[PENDING TEXT: issue-data-source]"
+      description: "[PENDING TEXT: issue-data-source-help]"
     validations:
       required: false

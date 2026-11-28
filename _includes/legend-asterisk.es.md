@@ -1,1 +1,1 @@
-[TEXTO PENDIENTE: legend-asterisk] ([\*](data.qmd))
+[PENDING TEXT: legend-asterisk] ([\*](data.qmd))

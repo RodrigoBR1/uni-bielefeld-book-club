@@ -150,3 +150,14 @@ $latin-ext: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0
 
 // Tables (Data page) scroll sideways on phones instead of breaking the layout.
 .cell-output-display table, main table { display: block; overflow-x: auto; }
+
+// ---- Quotes (Participate) ----
+.bbc-quote blockquote {
+  margin: 1rem 0 1.5rem;
+  padding: .5rem 0 .5rem 1rem;
+  border-left: 4px solid $accent;
+  font-family: $headings-font-family;
+  font-style: italic;
+  color: $ink;
+  p:last-child { font-family: $font-family-sans-serif; font-style: normal; color: $muted; font-size: .9rem; }
+}

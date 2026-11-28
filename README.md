@@ -1,5 +1,5 @@
 # Bielefeld Book Club
 
-[TEXTO PENDIENTE: readme]
+[PENDING TEXT: readme]
 
 <!-- Bullets for this text: docs/textos-pendientes.md, ID "readme". -->

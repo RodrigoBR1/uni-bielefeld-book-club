@@ -34,7 +34,7 @@ Todos los textos del sitio y del repo los escribe el mantenedor, en todos los id
 - traducciones de textos fijos a es/de/tr/it.
 
 En su lugar:
-1. Deja en cada lugar un **placeholder visible** con un ID, ej. `[TEXTO PENDIENTE: home-intro]`, para que el sitio renderice igual y se note qué falta.
+1. Deja en cada lugar un **placeholder visible** con un ID, ej. `[PENDING TEXT: home-intro]`, para que el sitio renderice igual y se note qué falta.
 2. Mantén un archivo `docs/textos-pendientes.md` con una entrada por texto:
    - ID, página e idioma(s).
    - Propósito del texto (qué tiene que lograr).
@@ -294,6 +294,7 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 - **babelquarto, traducción faltante:** si una página no tiene `*.<idioma>.qmd`, no existe en ese idioma (404 desde el menú) y el selector oculta ese idioma. Por eso las reviews se escriben una vez por idioma con el mismo texto.
 - **Turco:** Quarto trae `_language-tr.yml` (le faltan 5 claves menores, que salen en inglés).
 - **Tema:** `cosmo` + `assets/theme.scss`; `$web-font-path: false` evita que cosmo cargue Google Fonts.
+- **Placeholders en inglés:** formato `[PENDING TEXT: <id>]` (decisión del mantenedor). Los bullets de `docs/textos-pendientes.md` siguen en español.
 
 ## 16. Decisiones técnicas tomadas (fases 3–6, rama de trabajo)
 
@@ -308,5 +309,6 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 ## 17. Citas sobre la lectura (nuevo, uso en el sitio por definir)
 
 - Base de citas en `data/quotes.yml` (una entrada por cita: `id`, `text`, `author`, `work`, `creator`, `type`, `year`, `language`, `source`). La cura el mantenedor.
-- **Decisión abierta:** dónde y cómo se muestran (ej. una cita al azar en Home). No se publican hasta decidirlo.
-- Letras de canciones y textos con derechos: confirmar que se pueden publicar completos o usar un extracto corto con la fuente.
+- **Uso:** la cita `ciudad-de-piedra` va en Participate como homenaje y bienvenida (decisión del mantenedor), con crédito y link a la fuente (campo `source`) para escucharla/leerla. Helper: `R/quotes.R` (`quote_block()`); se muestra en su idioma original en todas las versiones.
+- Sin embeds (YouTube/Spotify cargan terceros, §8): solo links.
+- Derechos de autor: letra completa solo con permiso del artista; si no, un extracto corto con crédito y link.

@@ -1,18 +1,18 @@
 ---
-title: "[TEXTO PENDIENTE: data-title]"
+title: "[PENDING TEXT: data-title]"
 ---
 
 <!-- Page (es). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: data-intro]
+[PENDING TEXT: data-intro]
 
 {{< include _includes/legend-asterisk.es.md >}}
 
-## [TEXTO PENDIENTE: data-sources-title]
+## [PENDING TEXT: data-sources-title]
 
-[TEXTO PENDIENTE: data-sources]
+[PENDING TEXT: data-sources]
 
-## [TEXTO PENDIENTE: data-fields-title]
+## [PENDING TEXT: data-fields-title]
 
 ```{r}
 #| echo: false
@@ -21,37 +21,37 @@ for (f in list.files("R", full.names = TRUE)) source(f)
 cat(data_page_table("es"), sep = "\n")
 ```
 
-## [TEXTO PENDIENTE: data-precedence-title]
+## [PENDING TEXT: data-precedence-title]
 
-[TEXTO PENDIENTE: data-precedence]
+[PENDING TEXT: data-precedence]
 
-## [TEXTO PENDIENTE: data-matching-title]
+## [PENDING TEXT: data-matching-title]
 
-[TEXTO PENDIENTE: data-matching]
+[PENDING TEXT: data-matching]
 
-## [TEXTO PENDIENTE: data-normalization-title]
+## [PENDING TEXT: data-normalization-title]
 
-[TEXTO PENDIENTE: data-normalization]
+[PENDING TEXT: data-normalization]
 
-## [TEXTO PENDIENTE: data-stats-title]
+## [PENDING TEXT: data-stats-title]
 
-[TEXTO PENDIENTE: data-stats]
+[PENDING TEXT: data-stats]
 
-## [TEXTO PENDIENTE: data-cache-title]
+## [PENDING TEXT: data-cache-title]
 
-[TEXTO PENDIENTE: data-cache]
+[PENDING TEXT: data-cache]
 
-## [TEXTO PENDIENTE: data-limitations-title]
+## [PENDING TEXT: data-limitations-title]
 
-[TEXTO PENDIENTE: data-limitations]
+[PENDING TEXT: data-limitations]
 
-## [TEXTO PENDIENTE: data-licenses-title]
+## [PENDING TEXT: data-licenses-title]
 
-[TEXTO PENDIENTE: data-licenses]
+[PENDING TEXT: data-licenses]
 
-## [TEXTO PENDIENTE: data-contribute-title]
+## [PENDING TEXT: data-contribute-title]
 
-[TEXTO PENDIENTE: data-contribute]
+[PENDING TEXT: data-contribute]
 
 ```{r}
 #| echo: false

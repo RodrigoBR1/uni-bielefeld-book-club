@@ -1,11 +1,11 @@
 ---
-title: "[TEXTO PENDIENTE: explore-title]"
+title: "[PENDING TEXT: explore-title]"
 include-in-header: _includes/vendor-js.html
 ---
 
 <!-- Page (es). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: explore-intro]
+[PENDING TEXT: explore-intro]
 
 {{< include _includes/legend-asterisk.es.md >}}
 
