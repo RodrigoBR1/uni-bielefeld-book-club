@@ -304,3 +304,9 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 - **Mapa:** Natural Earth 1:110m simplificado (`data/lookup/world.geojson`, dominio público). Regiones ONU M49 desde la misma fuente (`data/lookup/regions_m49.csv`).
 - **Formularios:** URLs en `data/forms.yml`; sin URL, los botones "Mandar review" llevan a Participate.
 - **Reviews:** solo `approved` y `consent` TRUE; slug = título + hash CRC32 de fecha y nombre; páginas en `reviews/<slug>/` (generadas, fuera de git); texto escapado (sin Markdown/HTML de los miembros).
+
+## 17. Citas sobre la lectura (nuevo, uso en el sitio por definir)
+
+- Base de citas en `data/quotes.yml` (una entrada por cita: `id`, `text`, `author`, `work`, `creator`, `type`, `year`, `language`, `source`). La cura el mantenedor.
+- **Decisión abierta:** dónde y cómo se muestran (ej. una cita al azar en Home). No se publican hasta decidirlo.
+- Letras de canciones y textos con derechos: confirmar que se pueden publicar completos o usar un extracto corto con la fuente.

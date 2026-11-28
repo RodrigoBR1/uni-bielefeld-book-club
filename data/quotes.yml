@@ -1,0 +1,29 @@
+# Quotes about reading (curated by the maintainer).
+# One entry per quote. Fields:
+#   id:       stable short id (lowercase, hyphens)
+#   text:     the quote, exactly as published (keep line breaks with "|")
+#   author:   who says / wrote it
+#   work:     title of the book, song, speech...
+#   creator:  artist or publisher of the work, if different from the author
+#   type:     book | song | speech | interview | other
+#   year:     year of the work
+#   language: ISO 639-1 code of the text
+#   source:   link to the source (optional)
+
+- id: ciudad-de-piedra
+  text: |
+    Yo tengo la misión de crear, no de tener
+    Recuerda que la piedra pierde contra el papel
+    Intenta ayudar sin recibir algo después
+    Apoya a quienes no se pueden defender
+    Ofrécete a enseñar a quien quiere aprender
+    Y promueve lo importante que es el acto de leer
+    Es poder para ti, no para someter
+    Es un arma valiosa que te puede proteger
+  author: Matiah Chinaski
+  work: CIUDAD DE PIEDRA
+  creator: La Brígida Orquesta
+  type: song
+  year: 2026
+  language: es
+  source: ""
