@@ -1,51 +1,65 @@
 [
   {
+    "objectID": "reviews/pedro-paramo-0ffaf6bb/index.html",
+    "href": "reviews/pedro-paramo-0ffaf6bb/index.html",
+    "title": "Pedro Paramo",
+    "section": "",
+    "text": "review-by Test reader A\nreview-book Pedro Paramo (#1)\nreview-rating 📚📚📚📚📚 (5/5)\nreview-date 2026-10-02\n[test review 1]\n[second paragraph with *markdown* and &lt;b&gt;html&lt;/b&gt;]\nbtn-send-review btn-back-reviews"
+  },
+  {
     "objectID": "reviews.html",
     "href": "reviews.html",
-    "title": "[TEXTO PENDIENTE: reviews-title]",
+    "title": "[PENDING TEXT: reviews-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: reviews-intro]"
+    "text": "[PENDING TEXT: reviews-intro]"
   },
   {
     "objectID": "participate.html",
     "href": "participate.html",
-    "title": "[TEXTO PENDIENTE: participate-title]",
+    "title": "[PENDING TEXT: participate-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: participate-intro]\n[TEXTO PENDIENTE: participate-join]"
+    "text": "[PENDING TEXT: participate-intro]\n[PENDING TEXT: participate-join]"
   },
   {
     "objectID": "explore.html",
     "href": "explore.html",
-    "title": "[TEXTO PENDIENTE: explore-title]",
+    "title": "[PENDING TEXT: explore-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: explore-intro]"
+    "text": "[PENDING TEXT: explore-intro]"
   },
   {
     "objectID": "books.html",
     "href": "books.html",
-    "title": "[TEXTO PENDIENTE: books-title]",
+    "title": "[PENDING TEXT: books-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: books-intro]"
+    "text": "[PENDING TEXT: books-intro]"
   },
   {
     "objectID": "data.html",
     "href": "data.html",
-    "title": "[TEXTO PENDIENTE: data-title]",
+    "title": "[PENDING TEXT: data-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: data-intro]"
+    "text": "[PENDING TEXT: data-intro]"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "[TEXTO PENDIENTE: home-title]",
+    "title": "[PENDING TEXT: home-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: home-intro]\n[TEXTO PENDIENTE: home-next-meeting]\n[TEXTO PENDIENTE: home-current-book]"
+    "text": "[PENDING TEXT: home-intro]\n[PENDING TEXT: home-next-meeting]\n[PENDING TEXT: home-current-book]"
   },
   {
     "objectID": "privacy.html",
     "href": "privacy.html",
-    "title": "[TEXTO PENDIENTE: privacy-title]",
+    "title": "[PENDING TEXT: privacy-title]",
     "section": "",
-    "text": "[TEXTO PENDIENTE: privacy-draft]"
+    "text": "[PENDING TEXT: privacy-draft]"
+  },
+  {
+    "objectID": "reviews/orlando-5e791a5a/index.html",
+    "href": "reviews/orlando-5e791a5a/index.html",
+    "title": "Orlando",
+    "section": "",
+    "text": "review-by Test reader B\nreview-book Orlando (#13)\nreview-rating 📚📚📚 (3/5)\nreview-date 2026-10-05\n[test review 2]\nbtn-send-review btn-back-reviews"
   }
 ]
