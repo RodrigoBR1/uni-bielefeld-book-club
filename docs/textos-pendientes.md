@@ -1,6 +1,6 @@
 # Textos pendientes
 
-Una entrada por texto. El mantenedor escribe el texto; Claude solo deja el placeholder `[TEXTO PENDIENTE: <id>]` y estos bullets (CLAUDE.md §2.1).
+Una entrada por texto. El mantenedor escribe el texto; Claude solo deja el placeholder `[PENDING TEXT: <id>]` y estos bullets (CLAUDE.md §2.1).
 
 Las etiquetas cortas de la interfaz (menú, botones, filtros) no van aquí: están en `i18n/strings.yml`.
 

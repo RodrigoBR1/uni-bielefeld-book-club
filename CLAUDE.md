@@ -34,7 +34,7 @@ Todos los textos del sitio y del repo los escribe el mantenedor, en todos los id
 - traducciones de textos fijos a es/de/tr/it.
 
 En su lugar:
-1. Deja en cada lugar un **placeholder visible** con un ID, ej. `[TEXTO PENDIENTE: home-intro]`, para que el sitio renderice igual y se note qué falta.
+1. Deja en cada lugar un **placeholder visible** con un ID, ej. `[PENDING TEXT: home-intro]`, para que el sitio renderice igual y se note qué falta.
 2. Mantén un archivo `docs/textos-pendientes.md` con una entrada por texto:
    - ID, página e idioma(s).
    - Propósito del texto (qué tiene que lograr).
@@ -294,3 +294,4 @@ Cada fase termina con un hito verificable. Al terminar, mostrar cómo verificarl
 - **babelquarto, traducción faltante:** si una página no tiene `*.<idioma>.qmd`, no existe en ese idioma (404 desde el menú) y el selector oculta ese idioma. Por eso las reviews se escriben una vez por idioma con el mismo texto.
 - **Turco:** Quarto trae `_language-tr.yml` (le faltan 5 claves menores, que salen en inglés).
 - **Tema:** `cosmo` + `assets/theme.scss`; `$web-font-path: false` evita que cosmo cargue Google Fonts.
+- **Placeholders en inglés:** formato `[PENDING TEXT: <id>]` (decisión del mantenedor). Los bullets de `docs/textos-pendientes.md` siguen en español.

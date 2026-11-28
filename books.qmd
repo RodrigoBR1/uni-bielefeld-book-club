@@ -1,7 +1,7 @@
 ---
-title: "[TEXTO PENDIENTE: books-title]"
+title: "[PENDING TEXT: books-title]"
 ---
 
 <!-- Page stub (en). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: books-intro]
+[PENDING TEXT: books-intro]

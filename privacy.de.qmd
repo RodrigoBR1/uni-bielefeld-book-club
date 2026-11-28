@@ -1,7 +1,7 @@
 ---
-title: "[TEXTO PENDIENTE: privacy-title]"
+title: "[PENDING TEXT: privacy-title]"
 ---
 
 <!-- Page stub (de). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: privacy-draft]
+[PENDING TEXT: privacy-draft]

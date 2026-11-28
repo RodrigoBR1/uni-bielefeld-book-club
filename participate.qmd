@@ -1,9 +1,9 @@
 ---
-title: "[TEXTO PENDIENTE: participate-title]"
+title: "[PENDING TEXT: participate-title]"
 ---
 
 <!-- Page stub (en). Texts: see docs/textos-pendientes.md -->
 
-[TEXTO PENDIENTE: participate-intro]
+[PENDING TEXT: participate-intro]
 
-[TEXTO PENDIENTE: participate-join]
+[PENDING TEXT: participate-join]
